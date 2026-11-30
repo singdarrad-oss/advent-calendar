@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Адвент-календарь 2026 — Чёрно-белый</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 1cm;
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            margin: 0;
+            padding: 20px;
+            background: white;
+            color: #000;
+        }
+        
+        .card {
+            width: 15cm;
+            height: 10cm;
+            margin: 1cm auto;
+            padding: 1.5cm;
+            border: 3px solid #000;
+            border-radius: 10px;
+            position: relative;
+            page-break-after: always;
+            box-sizing: border-box;
+            background: white;
+        }
+        
+        /* Узоры для фона */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.03) 10px, rgba(0,0,0,0.03) 20px),
+                repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(0,0,0,0.03) 10px, rgba(0,0,0,0.03) 20px);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+        
+        .day {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #000;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .emoji {
+            font-size: 40px;
+            text-align: center;
+            margin: 10px 0;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .task {
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: center;
+            margin: 15px 0;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .details {
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 15px 0;
+            padding: 10px;
+            border: 1px dashed #666;
+            border-radius: 5px;
+            background: rgba(0,0,0,0.02);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .write-space {
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #000;
+            border-radius: 5px;
+            min-height: 80px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .write-space::before {
+            content: 'Заметки / Рисунки:';
+            position: absolute;
+            top: -12px;
+            left: 15px;
+            background: white;
+            padding: 0 10px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .weekend {
+            border: 4px double #000;
+        }
+        
+        @media print {
+            body { padding: 0; }
+            .card { 
+                page-break-after: always;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="day">День 1, Вт 1 декабря</div>
+    <div class="emoji">🎨</div>
+    <div class="task">Рисуем зимний автопортрет</div>
+    <div class="details">
+        <strong>Что нужно:</strong> бумага А4, карандаши или фломастеры<br>
+        <strong>Как делать:</strong> Нарисуй себя в зимней одежде — шапка, шарф, варежки. Добавь румянец на щеки и снежинки вокруг.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 2, Ср 2 декабря</div>
+    <div class="emoji">🌍</div>
+    <div class="task">Откуда берётся снег?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> мультик или книжка про круговорот воды<br>
+        <strong>Как делать:</strong> Посмотри короткий мультик или прочитай книжку. Обсудите: как вода превращается в снег? Почему зимой идёт снег, а летом дождь?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 3, Чт 3 декабря</div>
+    <div class="emoji">✂️</div>
+    <div class="task">Гирлянда, этап 1: вырезаем 2 снежинки</div>
+    <div class="details">
+        <strong>Что нужно:</strong> белая бумага, ножницы<br>
+        <strong>Как делать:</strong> Сложи квадрат бумаги в 4 раза. Вырежи треугольники по краям. Разверни — получилась снежинка! Сделай 2 штуки.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 4, Пт 4 декабря</div>
+    <div class="emoji">🐾</div>
+    <div class="task">Чьи следы на снегу?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> картинки со следами животных или прогулка на улицу<br>
+        <strong>Как делать:</strong> Рассмотри следы: заяц (длинные прыжки), собака (чёткие отпечатки), птичка (три точки). Чьи следы похожи на точки, а чьи на стрелочки?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 5, Сб 5 декабря 🟢</div>
+    <div class="emoji">🧊</div>
+    <div class="task">Готовим цветной лёд</div>
+    <div class="details">
+        <strong>Что нужно:</strong> формочки для льда, вода, гуашь<br>
+        <strong>Как делать:</strong> Налей воду в формочки. Добавь каплю гуаши разного цвета в каждую. Убери в морозилку на ночь. Завтра будем играть!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 6, Вс 6 декабря 🟢</div>
+    <div class="emoji">🔬</div>
+    <div class="task">Опыты со льдом</div>
+    <div class="details">
+        <strong>Что нужно:</strong> цветные кубики льда, шприц без иглы, соль, тёплая вода<br>
+        <strong>Как делать:</strong> Попробуй растопить лёд: капай тёплой водой из шприца, посыпай солью, дыши на него. Что работает быстрее?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 7, Пн 8 декабря</div>
+    <div class="emoji">🏐</div>
+    <div class="task">Мяч №1: учимся ловить</div>
+    <div class="details">
+        <strong>Что нужно:</strong> мягкий мяч, стена<br>
+        <strong>Как делать:</strong> Встань в 1 метре от стены. Бросай мяч в стену и лови двумя руками. Сделай 10 раз. Старайся не ронять мяч!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 8, Вт 9 декабря</div>
+    <div class="emoji">✂️</div>
+    <div class="task">Гирлянда, этап 2: ещё 3 снежинки</div>
+    <div class="details">
+        <strong>Что нужно:</strong> белая бумага, ножницы<br>
+        <strong>Как делать:</strong> Вырежи ещё 3 снежинки, но сделай их другими: с дырочками, с уголками, с разными узорами. Всего должно быть 5 снежинок.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 9, Ср 10 декабря</div>
+    <div class="emoji">🐦</div>
+    <div class="task">Почему птицы не мёрзнут?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> пёрышко (если найдёте) или картинки птиц<br>
+        <strong>Как делать:</strong> Рассмотри пёрышко или картинку. Что такое пух? Почему птицы взъерошиваются зимой? Как перья греют?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 10, Чт 11 декабря</div>
+    <div class="emoji">🏐</div>
+    <div class="task">Мяч №2: бросок с хлопком</div>
+    <div class="details">
+        <strong>Что нужно:</strong> мягкий мяч, стена<br>
+        <strong>Как делать:</strong> Брось мяч в стену. Пока он летит обратно, сделай 1 хлопок в ладоши. Потом поймай мяч двумя руками. Повтори 10 раз.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 11, Пт 12 декабря</div>
+    <div class="emoji">☕</div>
+    <div class="task">Готовим какао с зефирками</div>
+    <div class="details">
+        <strong>Что нужно:</strong> молоко, какао-порошок, сахар, зефирки (маршмеллоу)<br>
+        <strong>Как делать:</strong> Вместе с мамой/папой приготовь горячий шоколад или какао. Добавь зефирки сверху. Пейте вместе!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 12, Сб 13 декабря 🟢</div>
+    <div class="emoji">🎨</div>
+    <div class="task">Красим снег</div>
+    <div class="details">
+        <strong>Что нужно:</strong> бутылочка с распылителем, вода, гуашь<br>
+        <strong>Как делать:</strong> Налей воду в бутылочку, добавь гуашь разного цвета. Иди на улицу и рисуй на снегу! <br>
+        <strong>Если нет снега:</strong> смешай соду с кондиционером для волос — получится домашний снег. Крась его в миске.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 13, Вс 14 декабря 🟢</div>
+    <div class="emoji">🚶</div>
+    <div class="task">Семейная прогулка</div>
+    <div class="details">
+        <strong>Что нужно:</strong> тёплая одежда<br>
+        <strong>Как делать:</strong> Идите всей семьёй на прогулку. Найдите 5 признаков зимы (снег, лёд, морозный воздух и т.д.). Покормите птиц крошками или семечками.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 14, Пн 15 декабря</div>
+    <div class="emoji">🔬</div>
+    <div class="task">Опыт: тает ли лёд по-разному?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> 2 кубика льда, 2 миски, тёплая и холодная вода<br>
+        <strong>Как делать:</strong> Положи один кубик в тёплую воду, другой — в холодную. Засеки время. В какой воде лёд растает быстрее?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 15, Вт 16 декабря</div>
+    <div class="emoji">✂️</div>
+    <div class="task">Гирлянда, этап 3: флажок «Я в пути!»</div>
+    <div class="details">
+        <strong>Что нужно:</strong> цветная бумага, ножницы, фломастер<br>
+        <strong>Как делать:</strong> Вырежи флажок из цветной бумаги. Напиши на нём «Я в пути!» или наклей буквы. Это будет финальная часть гирлянды.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 16, Ср 17 декабря</div>
+    <div class="emoji">🌍</div>
+    <div class="task">Глобус/карта: где мы?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> глобус или карта мира<br>
+        <strong>Как делать:</strong> Найди на карте, где мы живём. Узнай, в каких странах сейчас зима, а где лето. Почему так происходит?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 17, Чт 18 декабря</div>
+    <div class="emoji">💃</div>
+    <div class="task">Танцуем как снежинки</div>
+    <div class="details">
+        <strong>Что нужно:</strong> весёлая музыка<br>
+        <strong>Как делать:</strong> Включи музыку и танцуй как снежинка на ветру: кружись, приседай, маши руками-ветками. Двигайся плавно и легко!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 18, Пт 19 декабря</div>
+    <div class="emoji">🏐</div>
+    <div class="task">Мяч №3: бросок разной рукой</div>
+    <div class="details">
+        <strong>Что нужно:</strong> мягкий мяч, стена<br>
+        <strong>Как делать:</strong> Брось мяч правой рукой, поймай двумя. Потом брось левой рукой, поймай двумя. Повтори 10 раз каждой рукой.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 19, Сб 20 декабря 🟢</div>
+    <div class="emoji">⛄</div>
+    <div class="task">Лепим снеговика</div>
+    <div class="details">
+        <strong>Что нужно:</strong> снег (или носки, вата, пуговицы)<br>
+        <strong>Как делать:</strong> Слепи снеговика на улице из трёх комков. Укрась пуговицами, морковкой, шарфом.<br>
+        <strong>Если нет снега:</strong> сделай снеговика дома из белых носков, набитых ватой.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 20, Вс 21 декабря 🟢</div>
+    <div class="emoji">🍪</div>
+    <div class="task">Печём печенье-снежинки</div>
+    <div class="details">
+        <strong>Что нужно:</strong> готовое тесто, формочки-снежинки, противень<br>
+        <strong>Как делать:</strong> Раскатай тесто, вырежи формочками снежинки и звёздочки. Испечи вместе с мамой/папой. Укрась сахарной пудрой!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 21, Пн 22 декабря</div>
+    <div class="emoji">🎀</div>
+    <div class="task">Гирлянда ФИНАЛ: собираем!</div>
+    <div class="details">
+        <strong>Что нужно:</strong> 5 снежинок, флажок «Я в пути!», нитка или ленточка, иголка<br>
+        <strong>Как делать:</strong> Нанижи на нитку все 5 снежинок и флажок. Повесь гирлянду на видное место в комнате!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 22, Вт 23 декабря</div>
+    <div class="emoji">🌌</div>
+    <div class="task">Северное сияние</div>
+    <div class="details">
+        <strong>Что нужно:</strong> фото или видео северного сияния<br>
+        <strong>Как делать:</strong> Посмотри красивые фотографии или видео. Обсуди: почему небо светится разными цветами? Где можно увидеть северное сияние?
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 23, Ср 24 декабря</div>
+    <div class="emoji">✉️</div>
+    <div class="task">Делаем открытку</div>
+    <div class="details">
+        <strong>Что нужно:</strong> цветная бумага, ножницы, клей, фломастеры<br>
+        <strong>Как делать:</strong> Сделай новогоднюю открытку для бабушки, дедушки или друга. Нарисуй ёлку, снежинки или снеговика. Напиши поздравление!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 24, Чт 25 декабря</div>
+    <div class="emoji">🏐</div>
+    <div class="task">Мяч №4: мишень на стене</div>
+    <div class="details">
+        <strong>Что нужно:</strong> мягкий мяч, стена, лист бумаги<br>
+        <strong>Как делать:</strong> Наклей на стену лист бумаги (мишень). Бросай мяч в стену так, чтобы он отскочил и попал в мишень. Тренируй глазомер!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 25, Пт 26 декабря</div>
+    <div class="emoji">🌳</div>
+    <div class="task">Как зимуют деревья?</div>
+    <div class="details">
+        <strong>Что нужно:</strong> прогулка на улицу<br>
+        <strong>Как делать:</strong> На прогулке обними дерево, рассмотри его кору. Почему деревья не мёрзнут? Как они защищаются от холода? (Кора как шуба, сбрасывание листьев.)
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 26, Сб 27 декабря 🟢</div>
+    <div class="emoji">🏰</div>
+    <div class="task">Крепость из подушек</div>
+    <div class="details">
+        <strong>Что нужно:</strong> подушки, одеяла, фонарик, зимняя сказка<br>
+        <strong>Как делать:</strong> Построй крепость из подушек и одеял. Залезь внутрь с фонариком и читай зимнюю сказку (например, «Снежная королева»).
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card weekend">
+    <div class="day">День 27, Вс 28 декабря 🟢</div>
+    <div class="emoji">🎲</div>
+    <div class="task">Семейная настолка или пазл</div>
+    <div class="details">
+        <strong>Что нужно:</strong> настольная игра или пазл<br>
+        <strong>Как делать:</strong> Собери всю семью и играйте в настольную игру или собирайте пазл вместе. Это время для общения и веселья!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 28, Пн 29 декабря</div>
+    <div class="emoji">🔬</div>
+    <div class="task">Снегопад в банке</div>
+    <div class="details">
+        <strong>Что нужно:</strong> банка с крышкой, вода, белые блёстки, пена для бритья<br>
+        <strong>Как делать:</strong> Налей в банку воду, добавь блёстки и пену для бритья. Закрой крышку и создай вихрь. Смотри, как падает «снег»!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 29, Вт 30 декабря</div>
+    <div class="emoji">👗</div>
+    <div class="task">Готовим наряд на Новый год</div>
+    <div class="details">
+        <strong>Что нужно:</strong> праздничная одежда, стишок или песенка<br>
+        <strong>Как делать:</strong> Примерь наряд на Новый год. Проверь, всё ли красиво. Репетируй стишок или песенку, которую будешь рассказывать.
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 30, Ср 31 декабря</div>
+    <div class="emoji">🎁</div>
+    <div class="task">Упаковываем подарки</div>
+    <div class="details">
+        <strong>Что нужно:</strong> подарочная бумага, ленточки, скотч<br>
+        <strong>Как делать:</strong> Упакуй подарки для семьи или сделай сюрприз для кого-то. Можно сделать подарок своими руками!
+    </div>
+    <div class="write-space"></div>
+</div>
+
+<div class="card">
+    <div class="day">День 31, Чт 1 января</div>
+    <div class="emoji">🎉</div>
+    <div class="task">Финал: рисуем любимые занятия</div>
+    <div class="details">
+        <strong>Что нужно:</strong> бумага, карандаши<br>
+        <strong>Как делать:</strong> Нарисуй 3 самых любимых занятия из адвент-календаря. Вспомни, что было самым интересным. Похвали себя — ты молодец! 🌟
+    </div>
+    <div class="write-space"></div>
+</div>
+
+</body>
+</html>
